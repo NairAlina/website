@@ -154,6 +154,13 @@ appwrite databases [COMMAND] [OPTIONS]
 ---
 * `list-tables [options]`
 * Get a list of all tables that belong to the provided databaseId. You can use the search parameter to filter your results.
+Example:
+
+```bash
+appwrite databases list-tables --database-id="<DATABASE_ID>"
+```
+
+This command returns a list of tables inside the specified database.
 ---
 * `create-table [options]`
 * Create a new Table. Before using this route, you should create a new database resource using either a [server integration](https://appwrite.io/docs/server/databases#databasesCreateTable) API or directly from your database console.
